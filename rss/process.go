@@ -56,7 +56,7 @@ func (j *rssJob) queueItemWithPvrs(item *media.FeedItem) bool {
 //			// imdbId is present, queue with radarr
 //			pvr.QueueFeedItem(item)
 //			queued = true
-//		}
+		}
 	}
 	return queued
 }
