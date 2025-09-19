@@ -52,11 +52,11 @@ func (j *rssJob) queueItemWithPvrs(item *media.FeedItem) bool {
 			// tvdbId/tmdbId is present, queue with sonarr
 			pvr.QueueFeedItem(item)
 			queued = true
-		case (item.ImdbId != "" || item.TmdbId != "") && util.ContainsMovieCategory(item.Categories) && pvr.Type() == "radarr":
-			// imdbId is present, queue with radarr
-			pvr.QueueFeedItem(item)
-			queued = true
-		}
+//		case (item.ImdbId != "" || item.TmdbId != "") && util.ContainsMovieCategory(item.Categories) && pvr.Type() == "radarr":
+//			// imdbId is present, queue with radarr
+//			pvr.QueueFeedItem(item)
+//			queued = true
+//		}
 	}
 	return queued
 }
